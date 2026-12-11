@@ -4,20 +4,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fff2f7">
-<title>For Aleeya ♡</title>
+<meta name="theme-color" content="#071426">
+<title>For My Alliesya Sofiea ♡</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
 
 :root {
-  --rose:#d77c9e;
-  --rose2:#b85f83;
-  --pink:#f8dce7;
-  --pale:#fff5f8;
-  --ink:#765568;
-  --muted:#a88798;
-  --white:#fffdfd;
+  --rose:#78aee8;
+  --rose2:#4d83c2;
+  --pink:#18375c;
+  --pale:#0b1b31;
+  --ink:#142b46;
+  --muted:#405a78;
+  --white:#f5f9ff;
 }
 
 * {box-sizing:border-box}
@@ -27,7 +27,7 @@ body {
   margin:0;
   color:var(--ink);
   font-family:'DM Sans',sans-serif;
-  background:radial-gradient(circle at 15% 15%,#fff 0 3%,transparent 24%),linear-gradient(145deg,#fff8fb,#fce8f0 55%,#fff7fa);
+  background:radial-gradient(circle at 15% 15%,#ffffff 0 3%,transparent 24%),linear-gradient(145deg,#ffffff 0%,#f4f8ff 48%,#edf5ff 100%);
   min-height:100vh;
   overflow-x:hidden;
 }
@@ -46,7 +46,7 @@ button {cursor:pointer}
 .float-heart {
   position:absolute;
   bottom:-40px;
-  color:#e8a9c0;
+  color:#78aee8;
   opacity:.5;
   animation:rise linear forwards;
 }
@@ -67,13 +67,31 @@ button {cursor:pointer}
 .panel {
   width:min(100%,480px);
   text-align:center;
-  background:#ffffffbd;
-  border:1px solid #fff;
-  box-shadow:0 24px 80px #b96d8b20;
+  background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(221,237,255,.48));
+  border:1px solid rgba(255,255,255,.88);
+  box-shadow:0 18px 55px rgba(67,105,151,.16),inset 0 1px 0 rgba(255,255,255,.95);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);
+  backdrop-filter:blur(22px) saturate(150%);
   border-radius:30px;
   padding:clamp(28px,7vw,48px);
-  backdrop-filter:blur(14px);
+  
 }
+
+.panel,.env-card,.music-card {
+  position:relative;
+  overflow:hidden;
+}
+
+.panel::before,.env-card::before,.music-card::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(125deg,rgba(255,255,255,.48),transparent 38%,rgba(173,207,245,.08) 72%,transparent);
+  border-radius:inherit;
+}
+
+.panel > *, .env-card > *, .music-card > * {position:relative}
 
 .kicker {
   font-size:10px;
@@ -91,13 +109,13 @@ h1,h2,h3,.serif {
 h1 {
   font-size:clamp(42px,10vw,64px);
   line-height:1.05;
-  color:#a94f76;
+  color:#102b4b;
   margin:16px 0;
 }
 
 h2 {
   font-size:clamp(32px,7vw,46px);
-  color:#a94f76;
+  color:#102b4b;
   margin:10px 0 16px;
 }
 
@@ -109,26 +127,27 @@ h2 {
 
 .heart-mark {
   font-size:32px;
-  color:#d889a8;
+  color:#8bbcf0;
   margin-bottom:12px;
 }
 
 .date-input {
   width:100%;
   margin:22px 0 12px;
-  border:1px solid #f0c7d7;
-  background:#fffafd;
+  border:1px solid #35577f;
+  background:rgba(255,255,255,.68);
+  border:1px solid rgba(111,151,199,.35);
   border-radius:14px;
   padding:15px;
   text-align:center;
   letter-spacing:.18em;
-  color:#80586d;
+  color:#142b46;
   outline:none;
 }
 
 .date-input:focus {
-  border-color:#d98bab;
-  box-shadow:0 0 0 4px #f8e0e9;
+  border-color:#83b8f2;
+  box-shadow:0 0 0 4px rgba(120,174,232,.2);
 }
 
 .btn {
@@ -136,22 +155,22 @@ h2 {
   border-radius:999px;
   padding:14px 24px;
   color:white;
-  background:linear-gradient(120deg,#e8a3bb,#c66d91);
-  box-shadow:0 10px 24px #c66d9138;
+  background:linear-gradient(120deg,#659bd8,#285c9a);
+  box-shadow:0 10px 24px #285c9a38;
   transition:.2s;
 }
 
 .btn:hover {
   transform:translateY(-2px);
-  box-shadow:0 14px 28px #c66d9145;
+  box-shadow:0 14px 28px #285c9a45;
 }
 
 .btn.full {width:100%}
-.tiny {font-size:11px;color:#b18c9e;margin-top:15px}
+.tiny {font-size:11px;color:#405a78;margin-top:15px}
 
 #error {
   min-height:18px;
-  color:#b65c7f;
+  color:#315b8c;
   font-size:12px;
   margin:8px 0;
 }
@@ -181,7 +200,7 @@ h2 {
 
 .top .mini {
   font-size:30px;
-  color:#d889a8;
+  color:#8bbcf0;
 }
 
 .top h1 {
@@ -200,7 +219,7 @@ h2 {
 .divider {
   width:70px;
   height:1px;
-  background:#e7b6c9;
+  background:#426b9b;
   margin:28px auto;
 }
 
@@ -232,12 +251,15 @@ h2 {
 }
 
 .env-card {
-  border:1px solid #f5dce6;
+  border:1px solid #29496f;
   border-radius:22px;
-  background:#ffffffb8;
+  background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(222,238,255,.48));
+  border:1px solid rgba(255,255,255,.9);
   padding:20px 12px 18px;
   text-align:center;
-  box-shadow:0 12px 30px #b96d8b12;
+  box-shadow:0 12px 30px rgba(68,105,151,.13),inset 0 1px 0 rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(18px) saturate(145%);
+  backdrop-filter:blur(18px) saturate(145%);
   transition:.25s;
 }
 
@@ -251,9 +273,9 @@ h2 {
   height:72px;
   margin:8px auto 14px;
   position:relative;
-  background:#f4c8d8;
+  background:#24466e;
   border-radius:5px;
-  box-shadow:0 7px 14px #c77d9920;
+  box-shadow:0 7px 14px #020b1d66;
   overflow:hidden;
 }
 
@@ -261,7 +283,7 @@ h2 {
   content:"";
   position:absolute;
   inset:0;
-  background:#f8dce6;
+  background:#18375c;
   clip-path:polygon(0 0,50% 58%,100% 0);
   z-index:2;
 }
@@ -270,7 +292,7 @@ h2 {
   content:"";
   position:absolute;
   inset:0;
-  background:#e9abc1;
+  background:#315b8c;
   clip-path:polygon(0 100%,50% 48%,100% 100%);
   z-index:3;
 }
@@ -282,18 +304,18 @@ h2 {
   top:48%;
   transform:translate(-50%,-50%);
   font-size:20px;
-  color:#fff;
+  color:#f5f9ff;
 }
 
 .env-card h3 {
   font-size:19px;
-  color:#a95b7c;
+  color:#18375c;
   margin:4px 0;
 }
 
 .env-card p {
   font-size:11px;
-  color:#b18c9e;
+  color:#405a78;
   margin:0;
 }
 
@@ -306,10 +328,13 @@ h2 {
 }
 
 .memory {
-  background:white;
+  background:rgba(255,255,255,.82);
   padding:9px 9px 15px;
-  border-radius:8px;
-  box-shadow:0 9px 26px #b96d8b20;
+  border:1px solid rgba(255,255,255,.95);
+  border-radius:12px;
+  box-shadow:0 9px 26px rgba(68,105,151,.16);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
   transform:rotate(var(--r));
 }
 
@@ -319,7 +344,7 @@ h2 {
   aspect-ratio:4/5;
   object-fit:cover;
   border-radius:4px;
-  background:#f8e1e9;
+  background:#18375c;
 }
 
 .memory span {
@@ -329,7 +354,7 @@ h2 {
   font-style:italic;
   font-size:14px;
   margin-top:10px;
-  color:#9e6c83;
+  color:#29496f;
 }
 
 /* MUSIC */
@@ -338,11 +363,13 @@ h2 {
   max-width:480px;
   margin:auto;
   text-align:center;
-  background:#ffffffc9;
-  border:1px solid white;
+  background:linear-gradient(145deg,rgba(255,255,255,.8),rgba(222,238,255,.5));
+  border:1px solid rgba(255,255,255,.9);
   border-radius:24px;
   padding:28px;
-  box-shadow:0 15px 40px #b96d8b16;
+  box-shadow:0 15px 40px rgba(68,105,151,.14),inset 0 1px 0 rgba(255,255,255,.95);
+  -webkit-backdrop-filter:blur(20px) saturate(150%);
+  backdrop-filter:blur(20px) saturate(150%);
 }
 
 .vinyl {
@@ -350,8 +377,8 @@ h2 {
   height:105px;
   margin:0 auto 18px;
   border-radius:50%;
-  background:radial-gradient(circle,#fff 0 8%,#d987a8 9% 16%,#71445b 17% 19%,#29212a 20% 68%,#51404b 69% 72%,#29212a 73%);
-  box-shadow:0 9px 22px #6b405333;
+  background:radial-gradient(circle,#fff 0 8%,#78aee8 9% 16%,#254d7d 17% 19%,#071426 20% 68%,#193354 69% 72%,#071426 73%);
+  box-shadow:0 9px 22px #020b1d99;
   animation:spin 7s linear infinite;
   animation-play-state:paused;
 }
@@ -374,18 +401,22 @@ h2 {
 }
 
 .soft-btn {
-  border:1px solid #efcbd9;
+  border:1px solid #35577f;
   border-radius:99px;
   padding:11px 17px;
-  background:#fff8fb;
-  color:#a65b7c;
+  background:rgba(255,255,255,.58);
+  color:#18375c;
+  border-color:rgba(111,151,199,.4);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.85);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
   font-size:12px;
 }
 
 footer {
   text-align:center;
   padding:20px 15px 55px;
-  color:#bd8da2;
+  color:#405a78;
   font-size:11px;
 }
 
@@ -396,8 +427,9 @@ footer {
   position:fixed;
   inset:0;
   z-index:10;
-  background:#55374770;
-  backdrop-filter:blur(7px);
+  background:rgba(7,20,38,.34);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
   padding:18px;
   place-items:center;
 }
@@ -411,10 +443,10 @@ footer {
   width:min(100%,560px);
   max-height:85svh;
   overflow:auto;
-  background:#fffafc;
+  background:#0c1e35;
   border-radius:20px;
   padding:clamp(25px,6vw,44px);
-  box-shadow:0 25px 80px #4b243b40;
+  box-shadow:0 25px 80px #000814aa;
   position:relative;
 }
 
@@ -422,11 +454,13 @@ footer {
   width:min(100%,560px);
   max-height:85svh;
   overflow-y:auto;
-  background:#fffafc;
-  border:1px solid #f1d6e1;
+  background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(225,239,255,.88));
+  border:1px solid rgba(255,255,255,.95);
+  -webkit-backdrop-filter:blur(24px) saturate(155%);
+  backdrop-filter:blur(24px) saturate(155%);
   border-radius:20px;
   padding:clamp(25px,6vw,44px);
-  box-shadow:0 25px 80px #4b243b40;
+  box-shadow:0 25px 80px #000814aa;
   position:relative;
 }
 
@@ -445,28 +479,30 @@ footer {
   object-fit:cover;
   border-radius:16px;
   margin:8px auto 24px;
-  background:#f8e1e9;
+  background:#18375c;
 }
 
 .letter p {
   font-family:'Playfair Display',Georgia,serif;
   font-size:16px;
   line-height:1.9;
-  color:#806174;
+  color:#243e5d;
 }
 
 .letter .sign {
   font-style:italic;
-  color:#b65e82;
+  color:#315b8c;
   font-size:20px;
 }
 
 .close {
   display:block;
   margin:22px auto 0;
-  background:#fff1f6;
-  border:1px solid #efcbd9;
-  color:#a65b7c;
+  background:rgba(255,255,255,.7);
+  border:1px solid rgba(111,151,199,.42);
+  color:#18375c;
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
   border-radius:99px;
   padding:10px 22px;
 }
@@ -477,6 +513,162 @@ footer {
   z-index:20;
   pointer-events:none;
 }
+
+
+/* COUNTDOWN LOCK */
+.countdown-wrap {
+  margin:22px 0 8px;
+}
+.countdown-label {
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.7;
+  margin:0 0 14px;
+}
+.countdown {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:8px;
+}
+.countdown-unit {
+  padding:13px 5px 11px;
+  border-radius:16px;
+  background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(216,234,255,.48));
+  border:1px solid rgba(255,255,255,.92);
+  box-shadow:0 8px 22px rgba(67,105,151,.12),inset 0 1px 0 rgba(255,255,255,.95);
+  -webkit-backdrop-filter:blur(16px) saturate(145%);
+  backdrop-filter:blur(16px) saturate(145%);
+}
+.countdown-number {
+  display:block;
+  color:#173b65;
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(24px,6vw,34px);
+  line-height:1.15;
+  font-variant-numeric:tabular-nums;
+}
+.countdown-unit small {
+  display:block;
+  margin-top:5px;
+  color:#526d8d;
+  font-size:9px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+#unlockForm {display:none}
+.unlock-note {
+  color:#405a78;
+  font-size:11px;
+  line-height:1.7;
+  margin-top:13px;
+}
+
+
+/* ADMIN ACCESS */
+.admin-entry {
+  position:fixed;
+  left:50%;
+  bottom:18px;
+  transform:translateX(-50%);
+  z-index:30;
+  padding:10px 18px;
+  border:1px solid rgba(255,255,255,.88);
+  border-radius:999px;
+  color:#294d76;
+  background:rgba(255,255,255,.62);
+  box-shadow:0 8px 24px rgba(44,83,130,.13);
+  -webkit-backdrop-filter:blur(18px);
+  backdrop-filter:blur(18px);
+  font-size:11px;
+  letter-spacing:.04em;
+  white-space:nowrap;
+}
+.admin-overlay {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:60;
+  padding:20px;
+  align-items:center;
+  justify-content:center;
+  background:rgba(17,37,62,.38);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+}
+.admin-overlay.show {display:flex}
+.admin-card {
+  width:min(100%,390px);
+  padding:26px 22px;
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:24px;
+  background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(226,239,255,.94));
+  box-shadow:0 24px 70px rgba(16,44,78,.24);
+  color:#234365;
+  text-align:center;
+}
+.admin-card h3 {
+  margin:0 0 8px;
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:25px;
+}
+.admin-card p {
+  color:#607995;
+  font-size:12px;
+  line-height:1.7;
+}
+.admin-input {
+  width:100%;
+  box-sizing:border-box;
+  margin:7px 0;
+  padding:13px 15px;
+  border:1px solid rgba(105,145,190,.28);
+  border-radius:13px;
+  outline:none;
+  color:#234365;
+  background:rgba(255,255,255,.8);
+  font:inherit;
+}
+.admin-action {
+  width:100%;
+  margin-top:10px;
+  padding:12px 16px;
+  border:0;
+  border-radius:999px;
+  color:white;
+  background:linear-gradient(120deg,#426f9f,#7299c4);
+  font:inherit;
+}
+.admin-close {
+  margin-top:12px;
+  padding:8px 15px;
+  border:0;
+  background:transparent;
+  color:#587493;
+  font:inherit;
+  font-size:12px;
+}
+.admin-error {min-height:18px;color:#b34d63;font-size:11px}
+.admin-success {
+  display:none;
+  padding:14px;
+  margin-top:14px;
+  border-radius:15px;
+  background:rgba(255,255,255,.65);
+  text-align:left;
+}
+.admin-success strong {color:#234365}
+.admin-success p {margin:6px 0 0}
+
+
+/* THREE-SONG SELECT PLAYER */
+#songChoice {
+  width:100%;
+  max-width:330px;
+  margin:8px auto 0;
+  color:#18375c;
+  background:rgba(255,255,255,.72);
+}
+#songChoice option {color:#18375c}
 
 /* RESPONSIVE */
 
@@ -518,30 +710,67 @@ footer {
   <div class="panel">
     <div class="heart-mark">♡</div>
     <div class="kicker">a little surprise awaits</div>
-    <h2>For Aleeya</h2>
+    <h2>For Alliesya Sofiea</h2>
 
-    <p class="sub">
-      Sebelum masuk, jawab satu soalan kecil dulu.<br>
-      Masukkan tarikh lahir untuk buka hadiah ini ♡
-    </p>
+    <div id="countdownWrap" class="countdown-wrap">
+      <p class="countdown-label">
+        Hadiah ini akan dibuka pada<br>
+        <strong>15 Januari 2027 · 12:00 AM</strong>
+      </p>
+      <div class="countdown" aria-live="off">
+        <div class="countdown-unit"><span class="countdown-number" id="cdDays">000</span><small>Hari</small></div>
+        <div class="countdown-unit"><span class="countdown-number" id="cdHours">00</span><small>Jam</small></div>
+        <div class="countdown-unit"><span class="countdown-number" id="cdMinutes">00</span><small>Minit</small></div>
+        <div class="countdown-unit"><span class="countdown-number" id="cdSeconds">00</span><small>Saat</small></div>
+      </div>
+      <p class="unlock-note">Sabar ya, kejutan khas untuk awak akan terbuka apabila waktunya tiba. ♡</p>
+    </div>
 
-    <input
-      class="date-input"
-      id="birthInput"
-      inputmode="numeric"
-      maxlength="6"
-      placeholder="DDMMYY"
-      aria-label="Tarikh lahir"
-    >
-
-    <button class="btn full" id="enterBtn">
-      Buka kejutan ♡
-    </button>
-
-    <div id="error"></div>
+    <div id="unlockForm">
+      <p class="sub">
+        Masa dah tiba! Masukkan tarikh lahir untuk buka hadiah ini ♡
+      </p>
+      <input
+        class="date-input"
+        id="birthInput"
+        inputmode="numeric"
+        maxlength="6"
+        placeholder="YYMMDD"
+        aria-label="Tarikh lahir"
+      >
+      <button class="btn full" id="enterBtn">
+        Buka kejutan ♡
+      </button>
+      <div id="error"></div>
+    </div>
     <div class="tiny">made with love, just for you</div>
   </div>
 </section>
+
+
+<!-- ADMIN LOGIN -->
+<button class="admin-entry" id="adminOpen" type="button">♙ Log masuk pentadbir</button>
+
+<div class="admin-overlay" id="adminOverlay" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+  <div class="admin-card">
+    <div class="heart-mark">⌘</div>
+    <h3 id="adminTitle">Admin Access</h3>
+    <p>Log masuk untuk membuka ruang pentadbir.</p>
+
+    <div id="adminLoginFields">
+      <input class="admin-input" id="adminUsername" autocomplete="username" placeholder="Username" aria-label="Username pentadbir">
+      <input class="admin-input" id="adminPassword" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password pentadbir">
+      <button class="admin-action" id="adminLogin" type="button">Log masuk</button>
+      <div class="admin-error" id="adminError"></div>
+    </div>
+
+    <div class="admin-success" id="adminSuccess">
+      <strong>✓ Berjaya log masuk, SHXR.</strong>
+      <p>Ruang pentadbir dibuka. Kandungan laman ini masih perlu diedit melalui fail HTML/GitHub Pages; perubahan dalam paparan laman tidak disimpan secara automatik.</p>
+    </div>
+    <button class="admin-close" id="adminClose" type="button">Tutup</button>
+  </div>
+</div>
 
 <!-- MAIN BIRTHDAY PAGE -->
 
@@ -553,7 +782,7 @@ footer {
 
     <h1>
       Happy Birthday,<br>
-      <i>Aleeya</i> ♡
+      <i>Alliesya</i> ♡
     </h1>
 
     <p>
@@ -631,32 +860,32 @@ footer {
     <div class="memory-grid" id="gallery">
 
       <div class="memory" style="--r:-2deg">
-        <img src="https://i.imgur.com/a8MPj6u.jpeg" alt="Memory 1">
+        <img src="https://i.imgur.com/7GkFZKO.png" alt="Memory 1">
         <span>pretty moments ♡</span>
       </div>
 
       <div class="memory" style="--r:2deg">
-        <img src="https://i.imgur.com/e76droY.jpeg" alt="Memory 2">
+        <img src="https://i.imgur.com/wd7pefs.jpeg" alt="Memory 2">
         <span>little things</span>
       </div>
 
       <div class="memory" style="--r:-1deg">
-        <img src="https://i.imgur.com/DbjhXsO.jpeg" alt="Memory 3">
+        <img src="https://i.imgur.com/1ztL78z.jpeg" alt="Memory 3">
         <span>sweet memories</span>
       </div>
 
       <div class="memory" style="--r:2deg">
-        <img src="https://i.imgur.com/r8FnVfz.jpeg" alt="Memory 4">
+        <img src="https://i.imgur.com/uVlyMED.png" alt="Memory 4">
         <span>beautiful days ♡</span>
       </div>
 
       <div class="memory" style="--r:-2deg">
-        <img src="https://i.imgur.com/3kKI4Qu.jpeg" alt="Memory 5">
+        <img src="https://i.imgur.com/FR9Uhe2.png" alt="Memory 5">
         <span>one of a kind</span>
       </div>
 
       <div class="memory" style="--r:1deg">
-        <img src="https://i.imgur.com/c3ZDnQw.png" alt="Memory 6">
+        <img src="https://i.imgur.com/VI9uXnl.png" alt="Memory 6">
         <span>always special ♡</span>
       </div>
 
@@ -664,9 +893,7 @@ footer {
   </section>
 
   <!-- MUSIC SECTION -->
-
   <section class="section" id="song">
-
     <div class="section-head">
       <div class="kicker">a soundtrack for today</div>
       <h2>One song for you</h2>
@@ -674,39 +901,28 @@ footer {
     </div>
 
     <div class="music-card">
-
       <div class="vinyl" id="vinyl"></div>
-
-      <strong class="serif" style="font-size:22px;color:#a95b7c">
+      <strong class="serif" style="font-size:22px;color:#b9d8ff">
         Your special song ♡
       </strong>
+      <p id="musicName">Theme song: A Thousand Years</p>
 
-      <p id="musicName">Belum ada lagu dipilih.</p>
+      <select id="songChoice" class="soft-btn">
+        <option value="">Choose your song ♫</option>
+        <option value="st12">ST12 - Cinta Tak Harus Memiliki</option>
+        <option value="moonlight">Ali Gatie - Moonlight</option>
+        <option value="demiwaktu">Ungu - Demi Waktu</option>
+      </select>
 
-      <div class="controls">
-
-        <label class="soft-btn" for="songFile">
-          Choose a song ♫
-        </label>
-
-        <input id="songFile" type="file" accept="audio/*">
-
-        <button class="btn" id="play" disabled style="margin:0">
-          ▶ Play
-        </button>
-
-        <button class="soft-btn" id="stop">
-          Stop
-        </button>
-
+      <div class="controls" style="margin-top:15px">
+        <button class="btn" id="play" type="button">▶ Play</button>
+        <button class="soft-btn" id="stop" type="button">Stop</button>
       </div>
-
-      <audio id="audio" loop></audio>
-
+      <audio id="audio" preload="auto"></audio>
     </div>
   </section>
 
-  <footer>made with ♡ for Nur Aleeya Farisha</footer>
+  <footer>made with ♡ for Alliesya Sofiea</footer>
 
 </main>
 
@@ -741,18 +957,18 @@ footer {
 <script>
 
 // PERSONALISE THESE VALUES
-const ACCESS_CODE = "091126";
-const BIRTHDAY_DATE = "2026-11-26";
+const ACCESS_CODE = "100115";
+const BIRTHDAY_DATE = "2027-01-15";
 
 // SIX DIFFERENT LETTERS AND PHOTOS
 
 const letters = {
 
   birthday: {
-    title:"Happy birthday, Aleeya ♡",
-    image:"https://i.imgur.com/U7oFEmA.jpeg",
+    title:"Happy birthday, Alliesya Sofiea ♡",
+    image:"https://i.imgur.com/pQs6PHk.jpeg",
     body:[
-      "Dear Aleeya,,",
+      "Dear Alliesya Sofiea,,",
       "Hari ini adalah hari istimewa untuk seseorang yang istimewa. Selamat hari lahir! Semoga setiap langkah yang awak ambil selepas ini dipermudahkan, setiap impian menjadi kenyataan dan setiap hari membawa sesuatu yang menggembirakan.",
       "Teruskan menjadi diri sendiri, jangan pernah berhenti percaya pada kemampuan awak. Awak berhak mendapat segala perkara baik yang sedang menanti di hadapan.! ♡",
       "May this new chapter bring you endless happiness. Happy birthday! ♡"
@@ -761,9 +977,9 @@ const letters = {
 
   smile: {
     title:"You Deserve Every Success ✨",
-    image:"https://i.imgur.com/fshPzm6.png",
+    image:"https://i.imgur.com/uyeem7X.png",
     body:[
-      "Dear Aleeya,",
+      "Dear Alliesya Sofiea,",
       "Melihat gambar ini mengingatkan kita bahawa setiap kejayaan mempunyai cerita dan usaha tersendiri di sebaliknya.",
       "Semoga awak terus melangkah lebih jauh, mencapai lebih banyak perkara yang membanggakan dan tidak pernah meragui kemampuan diri sendiri.Jangan lupa untuk menghargai setiap pencapaian, walaupun sekecil mana sekalipun. Setiap usaha awak pasti membawa makna.",
       "Keep shining and make more beautiful achievements. I'm rooting for you! ♡"
@@ -772,7 +988,7 @@ const letters = {
 
   dreams: {
     title:"For all your dreams ✧",
-    image:"https://i.imgur.com/MzPNVVs.png",
+    image:"https://i.imgur.com/bTfNrUO.jpeg",
     body:[
       "To the birthday girl,",
       "Jangan takut untuk bermimpi besar. Ambil satu langkah pada satu masa dan percaya pada usaha sendiri.",
@@ -782,9 +998,9 @@ const letters = {
 
   special: {
     title:"Keep That Smile ♡",
-    image:"https://i.imgur.com/NghjUqK.png",
+    image:"https://i.imgur.com/sbwj5nh.png",
     body:[
-      "Aleeya,",
+      "Alliesya Sofiea,",
       "Jangan pernah lupa bahawa kebahagiaan juga boleh ditemui dalam perkara-perkara kecil. Dalam gelak tawa, perbualan sederhana dan kenangan yang mungkin nampak biasa tetapi sebenarnya sangat bermakna.",
       "Semoga awak sentiasa mempunyai alasan untuk tersenyum, walaupun pada hari yang tidak begitu mudah.Teruskan menjadi seseorang yang membawa keceriaan dalam kehidupan orang sekeliling.",
       "Never lose that happiness. You deserve countless reasons to smile. ♡"
@@ -793,7 +1009,7 @@ const letters = {
 
   memories: {
     title:"Our little memories ❀",
-    image:"https://i.imgur.com/ftrOhsX.png",
+    image:"https://i.imgur.com/g1tnGrO.png",
     body:[
       "Some moments deserve to be remembered,",
       "Terima kasih untuk setiap kenangan, perbualan dan detik kecil yang menjadikan hari-hari lebih bermakna.",
@@ -803,9 +1019,9 @@ const letters = {
 
   future: {
     title:"For the days ahead ♡",
-    image:"https://i.imgur.com/pgy5rvo.jpeg",
+    image:"https://i.imgur.com/EJ6XoLW.jpeg",
     body:[
-      "Dear Aleeya,",
+      "Dear Alliesya Sofiea,",
       "Teruskan melangkah dengan semangat yang sama. Perjalanan hidup masih panjang dan banyak perkara menarik yang sedang menanti awak di hadapan.",
       "Semoga awak terus berjaya dalam apa jua bidang yang diceburi, berani mencuba peluang baharu dan sentiasa bangga dengan diri sendiri.Jangan sesekali lupa sejauh mana awak telah melangkah untuk sampai ke tahap sekarang.",
       "Keep growing, keep dreaming and keep being the amazing person you are. Happy birthday once again! ♡"
@@ -813,6 +1029,34 @@ const letters = {
   }
 
 };
+
+// COUNTDOWN: unlock at 15 January 2027, 00:00 Malaysia time (UTC+8)
+const UNLOCK_AT = new Date('2027-01-15T00:00:00+08:00').getTime();
+let countdownTimer;
+
+function updateCountdown() {
+  const remaining = UNLOCK_AT - Date.now();
+
+  if (remaining <= 0) {
+    document.getElementById('countdownWrap').style.display = 'none';
+    document.getElementById('unlockForm').style.display = 'block';
+    if (countdownTimer) clearInterval(countdownTimer);
+    return;
+  }
+
+  const days = Math.floor(remaining / 86400000);
+  const hours = Math.floor((remaining % 86400000) / 3600000);
+  const minutes = Math.floor((remaining % 3600000) / 60000);
+  const seconds = Math.floor((remaining % 60000) / 1000);
+
+  document.getElementById('cdDays').textContent = String(days).padStart(3, '0');
+  document.getElementById('cdHours').textContent = String(hours).padStart(2, '0');
+  document.getElementById('cdMinutes').textContent = String(minutes).padStart(2, '0');
+  document.getElementById('cdSeconds').textContent = String(seconds).padStart(2, '0');
+}
+
+updateCountdown();
+countdownTimer = setInterval(updateCountdown, 1000);
 
 // GATE SCREEN
 
@@ -836,7 +1080,9 @@ function enter() {
     bgMusic.volume = 0.5;
 
     if (bgMusic.paused) {
-      bgMusic.play().catch(error => {
+      bgMusic.play().then(() => {
+        document.getElementById('vinyl').classList.add('playing');
+      }).catch(error => {
         console.log('Muzik tidak dapat dimainkan:', error);
       });
     }
@@ -975,7 +1221,7 @@ function confettiBurst(amount=125) {
     r:Math.random()*6,
     vr:(Math.random()-.5)*.18,
 
-    c:['#e9a2bc','#f8dce7','#c97999','#fff','#dca9bf'][
+    c:['#78aee8','#18375c','#4d83c2','#fff','#a8c9f0'][
       Math.floor(Math.random()*5)
     ]
 
@@ -1023,6 +1269,136 @@ function draw() {
   }
 
 }
+
+
+
+// MUSIC PLAYER SYSTEM — fixed song links
+const bgMusic = document.getElementById('bgMusic');
+const audio = document.getElementById('audio');
+const songSelect = document.getElementById('songChoice');
+const playBtn = document.getElementById('play');
+const stopBtn = document.getElementById('stop');
+const musicName = document.getElementById('musicName');
+const vinyl = document.getElementById('vinyl');
+
+const songs = {
+  st12: {
+    name: 'ST12 - Cinta Tidak Harus Memiliki',
+    src: 'https://raw.githubusercontent.com/shxxr/birthday-sya/main/ST12_-_Cinta_Tidak_Harus_Memiliki_-_Audio_Lyric.mp3'
+  },
+  moonlight: {
+    name: 'Ali Gatie - Moonlight',
+    src: 'https://raw.githubusercontent.com/shxxr/birthday-sya/main/ali-gatie-moonlight-official-lyrics-video-128-ytshorts.savetube.me.mp3'
+  },
+  demiwaktu: {
+    name: 'Ungu - Demi Waktu',
+    src: 'https://raw.githubusercontent.com/shxxr/birthday-sya/main/ungu-demi-waktu-official-video-128-ytshorts.savetube.me.mp3'
+  }
+};
+
+function resumeThemeSong() {
+  audio.pause();
+  audio.currentTime = 0;
+  bgMusic.volume = 0.5;
+  bgMusic.play().catch(() => {});
+  vinyl.classList.remove('playing');
+  musicName.textContent = 'Theme song sedang dimainkan ♡';
+}
+
+playBtn.addEventListener('click', () => {
+  const selected = songs[songSelect.value];
+  if (!selected) {
+    musicName.textContent = 'Sila pilih lagu dahulu ♡';
+    return;
+  }
+
+  bgMusic.pause();
+  audio.pause();
+  audio.src = selected.src;
+  audio.load();
+
+  audio.play().then(() => {
+    musicName.textContent = selected.name;
+    vinyl.classList.add('playing');
+  }).catch(() => {
+    musicName.textContent = 'Lagu tidak dapat dimainkan. Cuba lagi.';
+    resumeThemeSong();
+  });
+});
+
+stopBtn.addEventListener('click', () => {
+  resumeThemeSong();
+});
+
+audio.addEventListener('ended', () => {
+  resumeThemeSong();
+});
+
+songSelect.addEventListener('change', () => {
+  if (!audio.paused) {
+    audio.pause();
+    audio.currentTime = 0;
+    vinyl.classList.remove('playing');
+  }
+
+  if (songSelect.value) {
+    musicName.textContent = songs[songSelect.value].name + ' — tekan Play ♡';
+  } else {
+    resumeThemeSong();
+  }
+});
+
+
+// ADMIN LOGIN + COUNTDOWN BYPASS
+const adminOverlay = document.getElementById('adminOverlay');
+const adminOpen = document.getElementById('adminOpen');
+const adminClose = document.getElementById('adminClose');
+const adminLogin = document.getElementById('adminLogin');
+
+const ADMIN_USERNAME = 'shxr';
+const ADMIN_PASSWORD = 'shxxr1234';
+
+adminOpen.addEventListener('click', () => {
+  adminOverlay.classList.add('show');
+  document.getElementById('adminError').textContent = '';
+});
+
+adminClose.addEventListener('click', () => {
+  adminOverlay.classList.remove('show');
+});
+
+adminOverlay.addEventListener('click', (event) => {
+  if (event.target === adminOverlay) {
+    adminOverlay.classList.remove('show');
+  }
+});
+
+adminLogin.addEventListener('click', () => {
+  const username = document.getElementById('adminUsername').value.trim();
+  const password = document.getElementById('adminPassword').value;
+  const error = document.getElementById('adminError');
+
+  if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
+  // Admin bypasses the countdown
+  document.getElementById('countdownWrap').style.display = 'none';
+  document.getElementById('unlockForm').style.display = 'block';
+  document.getElementById('adminLoginFields').style.display = 'none';
+  document.getElementById('adminSuccess').style.display = 'block';
+
+  // Hide admin login button after successful login
+  adminOpen.style.display = 'none';
+
+  error.textContent = '';
+} else {
+    error.textContent = 'Username atau password salah.';
+  }
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    adminOverlay.classList.remove('show');
+  }
+});
 
 </script>
 </body>
